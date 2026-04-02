@@ -1,0 +1,34 @@
+name: multiomics
+channels:
+  - conda-forge
+  - bioconda
+  - defaults
+dependencies:
+  - python>=3.8
+  - pandas
+  - numpy
+  - scipy
+  - scikit-learn
+  - matplotlib
+  - seaborn
+  - statsmodels
+  - networkx
+  - openpyxl  # for Excel output if needed
+  - adjustText  # for better label placement in plots
+  - pybiomart  # for gene annotation
+  - goatools  # for GO enrichment
+
+pip:
+  # Alternative: install from pip
+  - pandas
+  - numpy
+  - scipy
+  - scikit-learn
+  - matplotlib
+  - seaborn
+  - statsmodels
+  - networkx
+
+# To create:
+# conda env create -f environment.yml
+# conda activate multiomics
